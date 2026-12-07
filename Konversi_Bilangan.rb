@@ -181,7 +181,7 @@ def proses(input)
   true
 end
 
-puts "=== Konversi Bilangan ==="
+puts "Konversi Bilangan"
 puts "0b = Biner, 0o = Oktal, 0x = Heksadesimal"
 puts "Tanpa prefix = Desimal"
 puts "Integer 8-bit: signed -128..127, unsigned 0..255 (Two's Complement)"
